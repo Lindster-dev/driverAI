@@ -1,0 +1,12 @@
+# Django e banco de dados
+Django>=4.2
+psycopg2-binary>=2.9
+Pillow>=10.0  # Para ImageField (avatar)
+
+# API REST
+djangorestframework>=3.14
+djangorestframework-gis>=1.0
+
+# PostGIS/GIS - Django.contrib.gis requer GDAL instalado no sistema:
+# macOS:  brew install gdal
+# Ubuntu: sudo apt-get install gdal-bin libgdal-dev
